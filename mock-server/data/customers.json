@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "C001",
+    "first_name": "Krishna",
+    "last_name": "Kumar",
+    "email": "krishna.kumar@example.com",
+    "phone": "9876543210",
+    "address": "Chennai, Tamil Nadu",
+    "date_of_birth": "1998-01-15",
+    "account_balance": 15000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "C002",
+    "first_name": "Arun",
+    "last_name": "Prakash",
+    "email": "arun.prakash@example.com",
+    "phone": "9876543211",
+    "address": "Coimbatore, Tamil Nadu",
+    "date_of_birth": "1995-03-20",
+    "account_balance": 12000.00,
+    "created_at": "2024-01-02T11:00:00"
+  },
+  {
+    "customer_id": "C003",
+    "first_name": "Vijay",
+    "last_name": "Raj",
+    "email": "vijay.raj@example.com",
+    "phone": "9876543212",
+    "address": "Madurai, Tamil Nadu",
+    "date_of_birth": "1992-07-10",
+    "account_balance": 18000.75,
+    "created_at": "2024-01-03T12:00:00"
+  },
+  {
+    "customer_id": "C004",
+    "first_name": "Suresh",
+    "last_name": "Babu",
+    "email": "suresh.babu@example.com",
+    "phone": "9876543213",
+    "address": "Trichy, Tamil Nadu",
+    "date_of_birth": "1990-09-05",
+    "account_balance": 22000.10,
+    "created_at": "2024-01-04T09:30:00"
+  },
+  {
+    "customer_id": "C005",
+    "first_name": "Karthik",
+    "last_name": "Raman",
+    "email": "karthik.raman@example.com",
+    "phone": "9876543214",
+    "address": "Salem, Tamil Nadu",
+    "date_of_birth": "1996-11-12",
+    "account_balance": 9500.00,
+    "created_at": "2024-01-05T08:20:00"
+  },
+  {
+    "customer_id": "C006",
+    "first_name": "Deepak",
+    "last_name": "Nair",
+    "email": "deepak.nair@example.com",
+    "phone": "9876543215",
+    "address": "Erode, Tamil Nadu",
+    "date_of_birth": "1993-02-25",
+    "account_balance": 17500.25,
+    "created_at": "2024-01-06T14:45:00"
+  },
+  {
+    "customer_id": "C007",
+    "first_name": "Rahul",
+    "last_name": "Menon",
+    "email": "rahul.menon@example.com",
+    "phone": "9876543216",
+    "address": "Tirunelveli, Tamil Nadu",
+    "date_of_birth": "1991-06-18",
+    "account_balance": 11000.90,
+    "created_at": "2024-01-07T16:00:00"
+  },
+  {
+    "customer_id": "C008",
+    "first_name": "Manoj",
+    "last_name": "Kumar",
+    "email": "manoj.kumar@example.com",
+    "phone": "9876543217",
+    "address": "Vellore, Tamil Nadu",
+    "date_of_birth": "1994-08-22",
+    "account_balance": 20000.00,
+    "created_at": "2024-01-08T10:10:00"
+  },
+  {
+    "customer_id": "C009",
+    "first_name": "Ajay",
+    "last_name": "Singh",
+    "email": "ajay.singh@example.com",
+    "phone": "9876543218",
+    "address": "Hosur, Tamil Nadu",
+    "date_of_birth": "1997-04-14",
+    "account_balance": 8700.60,
+    "created_at": "2024-01-09T13:25:00"
+  },
+  {
+    "customer_id": "C010",
+    "first_name": "Ravi",
+    "last_name": "Shankar",
+    "email": "ravi.shankar@example.com",
+    "phone": "9876543219",
+    "address": "Dharmapuri, Tamil Nadu",
+    "date_of_birth": "1989-12-30",
+    "account_balance": 25000.80,
+    "created_at": "2024-01-10T17:50:00"
+  },
+  {
+    "customer_id": "C011",
+    "first_name": "Anil",
+    "last_name": "Kumar",
+    "email": "anil.kumar@example.com",
+    "phone": "9876543220",
+    "address": "Namakkal, Tamil Nadu",
+    "date_of_birth": "1998-05-11",
+    "account_balance": 14500.40,
+    "created_at": "2024-01-11T09:15:00"
+  },
+  {
+    "customer_id": "C012",
+    "first_name": "Harish",
+    "last_name": "Reddy",
+    "email": "harish.reddy@example.com",
+    "phone": "9876543221",
+    "address": "Karur, Tamil Nadu",
+    "date_of_birth": "1995-01-27",
+    "account_balance": 13200.00,
+    "created_at": "2024-01-12T11:35:00"
+  },
+  {
+    "customer_id": "C013",
+    "first_name": "Sanjay",
+    "last_name": "Patel",
+    "email": "sanjay.patel@example.com",
+    "phone": "9876543222",
+    "address": "Cuddalore, Tamil Nadu",
+    "date_of_birth": "1993-03-09",
+    "account_balance": 15800.75,
+    "created_at": "2024-01-13T12:55:00"
+  },
+  {
+    "customer_id": "C014",
+    "first_name": "Vikram",
+    "last_name": "Joshi",
+    "email": "vikram.joshi@example.com",
+    "phone": "9876543223",
+    "address": "Thanjavur, Tamil Nadu",
+    "date_of_birth": "1990-10-19",
+    "account_balance": 21000.30,
+    "created_at": "2024-01-14T14:20:00"
+  },
+  {
+    "customer_id": "C015",
+    "first_name": "Naveen",
+    "last_name": "Das",
+    "email": "naveen.das@example.com",
+    "phone": "9876543224",
+    "address": "Dindigul, Tamil Nadu",
+    "date_of_birth": "1996-07-07",
+    "account_balance": 9900.00,
+    "created_at": "2024-01-15T15:45:00"
+  },
+  {
+    "customer_id": "C016",
+    "first_name": "Kiran",
+    "last_name": "Varma",
+    "email": "kiran.varma@example.com",
+    "phone": "9876543225",
+    "address": "Tiruppur, Tamil Nadu",
+    "date_of_birth": "1992-11-23",
+    "account_balance": 17600.60,
+    "created_at": "2024-01-16T10:05:00"
+  },
+  {
+    "customer_id": "C017",
+    "first_name": "Pradeep",
+    "last_name": "Yadav",
+    "email": "pradeep.yadav@example.com",
+    "phone": "9876543226",
+    "address": "Nagapattinam, Tamil Nadu",
+    "date_of_birth": "1994-02-02",
+    "account_balance": 14200.20,
+    "created_at": "2024-01-17T08:40:00"
+  },
+  {
+    "customer_id": "C018",
+    "first_name": "Sunil",
+    "last_name": "Gupta",
+    "email": "sunil.gupta@example.com",
+    "phone": "9876543227",
+    "address": "Villupuram, Tamil Nadu",
+    "date_of_birth": "1991-06-30",
+    "account_balance": 18900.90,
+    "created_at": "2024-01-18T13:10:00"
+  },
+  {
+    "customer_id": "C019",
+    "first_name": "Ramesh",
+    "last_name": "Pillai",
+    "email": "ramesh.pillai@example.com",
+    "phone": "9876543228",
+    "address": "Perambalur, Tamil Nadu",
+    "date_of_birth": "1988-09-15",
+    "account_balance": 23000.00,
+    "created_at": "2024-01-19T16:25:00"
+  },
+  {
+    "customer_id": "C020",
+    "first_name": "Ganesh",
+    "last_name": "Iyer",
+    "email": "ganesh.iyer@example.com",
+    "phone": "9876543229",
+    "address": "Ariyalur, Tamil Nadu",
+    "date_of_birth": "1997-12-05",
+    "account_balance": 10500.75,
+    "created_at": "2024-01-20T18:00:00"
+  }
+]
