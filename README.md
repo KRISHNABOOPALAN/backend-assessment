@@ -35,6 +35,7 @@ project-root/
 │
 ├── docker-compose.yml
 ├── README.md
+├── .gitignore
 │
 ├── mock-server/
 │   ├── app.py
